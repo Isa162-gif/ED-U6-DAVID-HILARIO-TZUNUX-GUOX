@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.isaiassystems.hash3.controller.Hash3Controller"
+      spacing="20" alignment="CENTER"
+      prefWidth="460" prefHeight="350"
+      style="-fx-background-color: linear-gradient(to bottom, #e1f5fe, #b3e5fc);">
+
+    <padding><Insets top="20" bottom="20" left="20" right="20"/></padding>
+
+    <children>
+
+        <Label text="🔗 Hash con Separate Chaining"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <TextField fx:id="insertInput" promptText="Número para insertar"
+                   style="-fx-font-size: 16px; -fx-padding: 8px; -fx-border-color: blue; -fx-background-radius: 8;"/>
+
+        <Button text="Insertar" onAction="#onInsert"
+                style="-fx-background-color: #0288d1; -fx-text-fill: white; -fx-padding: 10 25;"/>
+
+        <TextField fx:id="searchInput" promptText="Número para buscar"
+                   style="-fx-font-size: 16px; -fx-padding: 8px; -fx-border-color: blue; -fx-background-radius: 8;"/>
+
+        <Button text="Buscar" onAction="#onSearch"
+                style="-fx-background-color: #0277bd; -fx-text-fill: white; -fx-padding: 10 25;"/>
+
+        <Label fx:id="resultLabel"
+               style="-fx-font-size: 18px; -fx-font-style: italic;"/>
+
+    </children>
+
+</VBox>

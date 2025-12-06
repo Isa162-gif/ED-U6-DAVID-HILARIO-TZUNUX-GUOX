@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.isaiassystems.secuencial2.controller.SequentialSearch2Controller">
+
+    <children>
+        <Label text="Búsqueda Secuencial (Mayor menor que X)"/>
+        <TextField fx:id="inputValue" promptText="Ingresa número X"/>
+        <Button text="Buscar" onAction="#onSearch"/>
+        <Label fx:id="resultLabel" text="Resultado aquí"/>
+    </children>
+
+</VBox>

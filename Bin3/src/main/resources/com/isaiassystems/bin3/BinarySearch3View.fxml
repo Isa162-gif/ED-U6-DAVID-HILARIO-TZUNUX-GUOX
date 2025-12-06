@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox
+        xmlns="http://javafx.com/javafx"
+        xmlns:fx="http://javafx.com/fxml"
+        fx:controller="com.isaiassystems.bin3.controller.BinarySearch3Controller"
+        spacing="20" alignment="CENTER"
+        prefWidth="420" prefHeight="320"
+        style="-fx-background-color: linear-gradient(to bottom, #f8f9fa, #e3f2fd);">
+
+    <padding>
+        <Insets top="20" bottom="20" left="20" right="20"/>
+    </padding>
+
+    <children>
+
+        <Label text="🔍 Búsqueda Binaria (Contar ocurrencias)"
+               style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #0d47a1;"/>
+
+        <TextField fx:id="inputValue"
+                   promptText="Ingresa número a buscar"
+                   style="-fx-font-size: 16px; -fx-padding: 8px; -fx-background-radius: 8; -fx-border-color: #1e88e5; -fx-border-radius: 8;"/>
+
+        <Button text="Buscar" onAction="#onSearch"
+                style="-fx-background-color: #1976d2; -fx-text-fill: white; -fx-font-size: 16px; -fx-padding: 10 25; -fx-background-radius: 10;"/>
+
+        <Label fx:id="resultLabel"
+               text="Resultado aparecerá aquí"
+               style="-fx-font-size: 18px; -fx-text-fill: #0d47a1; -fx-font-style: italic;"/>
+
+    </children>
+
+</VBox>
